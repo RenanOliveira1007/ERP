@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Painel Marketplace</h1>
+    <button>Importar Vendas</button>
+
+<div class="cards">
+    
+    <div class="card">
+        <h3>Faturamento Total</h3>
+        <p id="faturamento"></p>
+    </div>
+
+    <div class="card">
+        <h3>Quantidade de Vendas</h3>
+        <p id="quantidade-vendas"></p>
+    </div>
+
+    <div class="card">
+        <h3>Ticket Médio</h3>
+        <p id="ticket-medio"></p>
+    </div>
+
+    <div class="card">
+        <h3>Produto Mais Vendido</h3>
+        <p id="produto-mais-vendido"></p>
+    </div>
+
+    <div class="card">
+        <h3>Produto que Mais Faturou</h3>
+        <p id="produto-mais-faturou"></p>
+    </div>
+
+    <div class="card">
+        <h3>Produto Mais Lucrativo</h3>
+        <p id="produto-mais-lucrativo"></p>
+    </div>
+    
+    <div class="card">
+        <h3>Lucro Total</h3>
+        <p id="lucro-total"></p>
+    </div>
+</div>
+    <h2>Vendas</h2>
+
+    <table id="tabela-vendas">
+        <thead>
+            <tr>
+                <th>Nº Pedido</th>
+                <th>SKU</th>
+                <th>Produto</th>
+                <th>Quantidade</th>
+                <th>Valor</th>
+            </tr>
+        </thead>
+        <tbody id="corpo-tabela">
+
+        </tbody>
+    </table>
+<script src="js/vendas.js"></script>
+<script src="js/utils.js"></script>
+<scriot src="js/indicadores.js"></scriot>
+<script src="js/dashboard.js"></script>
+<script src="js/produtos.js"></script>
+<script src="js/app.js"></script>
+</body>
+
+</html>
